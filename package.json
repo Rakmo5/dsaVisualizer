@@ -1,0 +1,13 @@
+{
+  "name": "dsa-visualizer",
+  "private": true,
+  "workspaces": [
+    "client",
+    "server",
+    "shared"
+  ],
+  "scripts": {
+    "dev": "echo \"Run client and server separately for now (we'll wire concurrent start later)\"",
+    "test": "echo \"run tests from shared with: cd shared && npm test\""
+  }
+}

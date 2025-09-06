@@ -1,0 +1,165 @@
+
+Step-by-Step Roadmap (handoff-friendly)
+
+Each step lists what to build, what DSA you’ll touch, and what “done” means—perfect to delegate.
+
+Project Bootstrap
+
+Deliverable: Monorepo or two repos; Prettier/ESLint; Tailwind; Express scaffold.
+
+DSA Focus: — (setup)
+
+Accept: npm run dev works both sides, health check /healthz.
+
+Auth & Users
+
+Deliverable: Signup/login/logout, JWT cookies, protected routes.
+
+DSA Focus: Hash maps (conceptual: sessions/claims).
+
+Accept: Unable to access /me without token; refresh works; basic rate-limit.
+
+Database Schema v1
+
+Deliverable: Tables/collections: users, problems, submissions, testcases, leaderboard.
+
+DSA Focus: Index trade-offs (hash/B-tree), pagination.
+
+Accept: Migrations run; seed script inserts 5 demo problems.
+
+Dashboard + Navigation
+
+Deliverable: Sidebar/topbar, recent activity, quick links to visualizers.
+
+DSA Focus: — (UX)
+
+Accept: Responsive layout, route guard works.
+
+Sorting Visualizer (MVP)
+
+Deliverable: Visualize array bars; controls (size, speed, shuffle, algorithm); step-by-step animation.
+
+DSA Focus: Iterative vs recursive sorts; time/space Big-O overlay.
+
+Accept: All listed sorts run; pause/play/step works; array states recorded.
+
+Searching Visualizer
+
+Deliverable: Linear vs Binary with mid pointer, comparisons count.
+
+DSA Focus: Divide-and-conquer vs scan.
+
+Accept: Works for sorted/unsorted toggles; correctness checked against target.
+
+Problem Runner (Stacks/Queues)
+
+Deliverable: Problem page (statement → input → run → output → explanation).
+
+DSA Focus: Stack/queue ops; monotonic stack (NGE); LRU design.
+
+Accept: Hidden tests pass; failure shows counterexample.
+
+Leaderboard & Profile
+
+Deliverable: Global leaderboard; user profile with history, streaks.
+
+DSA Focus: Sorting aggregations; range queries; caching.
+
+Accept: Pagination; ties handled; profile stats computed server-side.
+
+Trees Module
+
+Deliverable: BST builder; operations (insert/delete/search); traversals visualization.
+
+DSA Focus: Tree invariants; recursion; rotations (optional).
+
+Accept: Visual tree updates per op; traversal orders verified.
+
+Graphs Module
+
+Deliverable: Graph editor (add nodes/edges, weights); BFS/DFS/Dijkstra visualization.
+
+DSA Focus: Adjacency list vs matrix; queue vs stack; priority queue.
+
+Accept: Shows frontier, visited, parent; shortest path highlights correctly.
+
+Submissions & Verdicts
+
+Deliverable: Submit code/inputs (start with server-side reference solutions); verdicts with runtime.
+
+DSA Focus: Complexity ceilings; worst-case tests.
+
+Accept: AC/WA/TLE statuses; stores run logs.
+
+DP Module
+
+Deliverable: Tabulation grid visualizer; state transitions; path reconstruction when applicable.
+
+DSA Focus: Overlapping subproblems, optimal substructure.
+
+Accept: Example problems compute correct answers; state table visible.
+
+Admin & Content
+
+Deliverable: Admin screen to add/edit problems, tags, difficulty.
+
+DSA Focus: Tag filtering & indexing.
+
+Accept: Form validations; problems live instantly.
+
+Observability & Polishing
+
+Deliverable: Request logs, error boundaries, empty states, accessibility passes.
+
+DSA Focus: — (ops)
+
+Accept: 0 critical a11y issues; basic performance budget met.
+
+Sandbox (Optional)
+
+Deliverable: Worker process or containerized runner; timeout/memory limit.
+
+DSA Focus: Scheduler/timeouts; safe exec.
+
+Accept: Kills infinite loops; isolates runs.
+
+------------------------------------------------------------------------
+
+
+Context:
+We’re building a Full-Stack DSA Visualizer & Practice Platform. Tech: React+Tailwind, Node/Express, Postgres.
+
+Task (Step X):
+[e.g., FE-5 Sorting Visualizer MVP]
+
+Requirements:
+- Visualize array bars; controls: size, speed, shuffle, pick algo.
+- Implement Bubble, Selection, Insertion, Merge, Quick, Heap as pure functions that emit step states.
+- UI supports play/pause/step and shows comparisons/swaps count and Big-O.
+
+Deliverables:
+- React components: StepController, ArrayBars, AlgoPicker.
+- Pure functions with tests.
+- Demo inputs and a README for usage.
+
+Acceptance Criteria:
+- All algorithms produce correct sorted output and consistent step traces.
+- Controls are responsive; animation can be paused and resumed.
+
+
+----------------------------------------------------------------------------------
+
+
+DSA main:
+https://chatgpt.com/share/68b86c64-0a90-8011-a445-b2df936d3a47
+
+
+DSA_1:
+https://chatgpt.com/share/68b86e16-c588-8011-a75d-c3fd16b52ba3
+DSA_1_help:
+https://chatgpt.com/share/68b874a7-2c88-8011-8625-f4f43e7e2aae
+
+step 1 done
+
+-----------------------------------------------------------------------------------------
+
